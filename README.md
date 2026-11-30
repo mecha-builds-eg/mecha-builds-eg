@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mechatronics, code and design projects
 
-<!--
-**mecha-builds-eg/mecha-builds-eg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering and creative projects in one place. Each type of work has its own repository, and each project lives in its own folder with a short README.
 
-Here are some ideas to get you started:
+## Repositories
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Type | Repository | What goes there |
+|------|-----------|-----------------|
+| Software | `software-projects` | Python, Arduino and other code projects |
+| Systems | `systems` | Full systems: automation, electronics, robotics, integrations |
+| Design | `wisdom-designs` | Illustrated wisdom series (English), public |
+| Design | `design-projects` | Other design work: CAD, graphics, layouts |
+| Other | `other` | Anything that does not fit above |
+
+## Naming rules
+
+- Repository names: lowercase, words joined with hyphens.
+- Project folders: `short-project-name/`, with a `README.md` inside (what it is, how to run or view it).
+- Files in a project: `images/`, `src/`, `docs/`, `cad/` as needed.
+- Image files: `series-NN-topic.jpg`, for example `wisdom-01-patience.jpg`.
